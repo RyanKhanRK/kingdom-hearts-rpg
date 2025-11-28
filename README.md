@@ -7,7 +7,6 @@ Play as Terra, Mickey, Ventus, and Aqua and defeat Master Xehanort in a strategi
 
 ## 🎮 How to Run
 
-python game.py
 ---
 
 ## 🧠 Game Summary
